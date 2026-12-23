@@ -29,4 +29,4 @@ I'm Baran, an engineer & researcher, originally from Berlin 🐻 and currently w
 ★ [crabrowser/cra](https://github.com/crabrowser/cra) · [ghollbeck/ClaudeCokeCameraReady](https://github.com/ghollbeck/ClaudeCokeCameraReady) · [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe)
 <!-- stars:end -->
 
-<samp>[my webpage](https://flawn.eu) · [scholar](https://scholar.google.com/citations?user=n4J2-ywAAAAJ&hl=en) · [linkedin](https://www.linkedin.com/in/baranpeters) · [mail](mailto:me@flawn.eu)</samp>
+<samp>[my webpage](https://baran.pe) · [scholar](https://scholar.google.com/citations?user=n4J2-ywAAAAJ&hl=en) · [linkedin](https://www.linkedin.com/in/baranpeters) · [mail](mailto:me@flawn.eu)</samp>
