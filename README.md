@@ -6,7 +6,7 @@
 I'm Baran, an engineer & researcher, originally from Berlin 🐻 and currently working at Mistral 🐈 and co-leading [CORDA](https://cordademocracy.org). In my spare time, I ponder currently a lot about LLMs and how they affect the way we live and make sense together. Besides that, I like to enjoy the sun, drink a wine and listen to music. Enjoy!
 
 <!-- paris:start -->
-<samp>📍 paris · utc+1 · ☀ 08:43 → 16:58 · 🌕</samp>
+<samp>📍 paris · utc+1 · ☀ 08:43 → 16:59 · 🌖</samp>
 <!-- paris:end -->
 
 <!-- band:start -->
@@ -26,7 +26,7 @@ I'm Baran, an engineer & researcher, originally from Berlin 🐻 and currently w
 ### recently starred
 
 <!-- stars:start -->
-★ [ghollbeck/ClaudeCokeCameraReady](https://github.com/ghollbeck/ClaudeCokeCameraReady) · [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) · [mistralai/cookbook](https://github.com/mistralai/cookbook)
+★ [crabrowser/cra](https://github.com/crabrowser/cra) · [vemonet/alt-tab-macos-free](https://github.com/vemonet/alt-tab-macos-free) · [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)
 <!-- stars:end -->
 
 <samp>[my webpage](https://baran.pe) · [scholar](https://scholar.google.com/citations?user=n4J2-ywAAAAJ&hl=en) · [linkedin](https://www.linkedin.com/in/baranpeters) · [mail](mailto:me@flawn.eu)</samp>
