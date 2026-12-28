@@ -26,7 +26,7 @@ I'm Baran, an engineer & researcher, originally from Berlin 🐻 and currently w
 ### recently starred
 
 <!-- stars:start -->
-★ [ghollbeck/ClaudeCokeCameraReady](https://github.com/ghollbeck/ClaudeCokeCameraReady) · [quickjs-ng/quickjs](https://github.com/quickjs-ng/quickjs) · [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe)
+★ [ghollbeck/ClaudeCokeCameraReady](https://github.com/ghollbeck/ClaudeCokeCameraReady) · [Joelheile/voz](https://github.com/Joelheile/voz) · [mistralai/cookbook](https://github.com/mistralai/cookbook)
 <!-- stars:end -->
 
 <samp>[my webpage](https://baran.pe) · [scholar](https://scholar.google.com/citations?user=n4J2-ywAAAAJ&hl=en) · [linkedin](https://www.linkedin.com/in/baranpeters) · [mail](mailto:me@flawn.eu)</samp>
